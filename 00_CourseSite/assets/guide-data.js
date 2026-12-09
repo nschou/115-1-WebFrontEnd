@@ -775,8 +775,8 @@ window.GUIDE_SESSION = {
   "20": {
     pre: "quiz.html?set=U20pre",
     links: [
-      { label: "SDD clarify 教師講義", href: "reader.html?file=" + encodeURIComponent("../90_技術與架構/13_SDD clarify/00_講義.md") },
-      { label: "SDD clarify 學生操作手冊", href: "reader.html?file=" + encodeURIComponent("../90_技術與架構/13_SDD clarify/00_學生操作手冊.md") }
+      { label: "SDD clarify 教師講義", href: "../90_技術與架構/13_SDD clarify/00_講義.md" },
+      { label: "SDD clarify 學生操作手冊", href: "../90_技術與架構/13_SDD clarify/00_學生操作手冊.md" }
     ],
     post: "quiz.html?set=U20post"
   },
