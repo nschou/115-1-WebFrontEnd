@@ -11,7 +11,7 @@ const root = path.dirname(fileURLToPath(import.meta.url));
 const site = path.join(root, "00_CourseSite");
 const enc = (p) => encodeURIComponent(p);
 const BASE = "../90_技術與架構/";
-
+const READER_VERSION = "dc2b489-fix3";
 const LECTURES = [
   ["W11", 0, "開發環境：Bun＋Next.js＋Prisma＋serverless＋Tailwind", "能啟動、能連資料庫、能改畫面", "00_開發環境"],
   ["W11", 1, "全端地圖與一次請求的生命週期", "四層圖＋三個卡點", "01_全端地圖與請求生命週期"],
@@ -45,8 +45,8 @@ const MEASURES = [
 
 const row = ([week, no, title, output, folder]) => {
   const links = folder
-    ? `<a class="secondary" href="reader.html?file=${enc(BASE + folder + "/00_講義.md")}">講義</a>
-       <a class="ghost" href="reader.html?file=${enc(BASE + folder + "/00_學生操作手冊.md")}">手冊</a>`
+    ? `<a class="secondary" href="reader.html?v=${READER_VERSION}&file=${enc(BASE + folder + "/00_講義.md")}">講義</a>
+       <a class="ghost" href="reader.html?v=${READER_VERSION}&file=${enc(BASE + folder + "/00_學生操作手冊.md")}">手冊</a>`
     : '<span class="muted">尚未產出</span>';
   return `        <tr>
           <td>${week}</td>
@@ -98,7 +98,7 @@ ${LECTURES.map(row).join("\n")}
       <p><a class="primary" href="weeks.html">看每週流程</a> <a class="secondary" href="quiz.html">開始線上測驗</a>（15 分鐘，交卷後產生 PDF）</p>
       <table class="map-table">
         <tr><th>項目</th><th>說明</th><th>連結</th></tr>
-${MEASURES.map(([title, desc, file]) => { const href = file.startsWith("../") ? file : BASE + "實驗與量測/" + file; return `        <tr><td><b>${title}</b></td><td class="muted">${desc}</td><td><a class="secondary" href="reader.html?file=${enc(href)}">線上觀看</a></td></tr>`; }).join("\n")}
+${MEASURES.map(([title, desc, file]) => { const href = file.startsWith("../") ? file : BASE + "實驗與量測/" + file; return `        <tr><td><b>${title}</b></td><td class="muted">${desc}</td><td><a class="secondary" href="reader.html?v=${READER_VERSION}&file=${enc(href)}">線上觀看</a></td></tr>`; }).join("\n")}
       </table>
     </section>
     <footer class="site-footer">

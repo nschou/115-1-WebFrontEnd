@@ -2,6 +2,7 @@
   var data = window.GUIDE_DATA;
   var STORAGE = "course-guide-progress-v1";
   var state = { done: {} };
+  var READER_VERSION = "dc2b489-fix3";
   try { state = JSON.parse(localStorage.getItem(STORAGE) || '{"done":{}}'); } catch (e) { state = { done: {} }; }
 
   function esc(value) {
@@ -10,7 +11,7 @@
     });
   }
   function docHref(file) {
-    return /\.md$/i.test(file) ? "reader.html?file=" + encodeURIComponent(file) : file;
+    return /\.md$/i.test(file) ? "reader.html?v=" + READER_VERSION + "&file=" + encodeURIComponent(file) : file;
   }
   function stageById(id) { return data.stages.find(function (s) { return s.id === id; }) || data.stages[0]; }
   function currentId() {

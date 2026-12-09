@@ -11,9 +11,9 @@ import { MATERIALS } from "./00_CourseSite/assets/materials-data.mjs";
 const root = path.dirname(fileURLToPath(import.meta.url));
 const site = path.join(root, "00_CourseSite");
 const enc = (p) => encodeURIComponent(p);
-
+const READER_VERSION = "dc2b489-fix3";
 const row = (m) => {
-  const reader = m.kind === "doc" ? "reader.html?file=" + enc(m.href) : m.href;
+  const reader = m.kind === "doc" ? "reader.html?v=" + READER_VERSION + "&file=" + enc(m.href) : m.href;
   const raw = m.kind === "doc"
     ? `<a class="ghost" href="${m.href}" download>原始檔</a>`
     : '<span class="muted">—</span>';
