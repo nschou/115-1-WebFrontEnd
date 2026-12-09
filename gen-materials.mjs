@@ -45,14 +45,14 @@ const html = `<!doctype html>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="教材索引：教學視角、學習者步驟、參考資料。">
-  <title>教材索引｜服務設計到 Spec</title>
+  <title>教材索引｜服務設計到 SDD(Spec-Driven-Development) AI協作</title>
   <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
   <header class="topbar">
     <a class="brand" href="index.html" aria-label="回到學習導航">
       <span class="brand-mark">18</span>
-      <span><b>服務設計到 Spec</b><small>教材索引</small></span>
+      <span><b>服務設計到 SDD(Spec-Driven-Development) AI協作</b><small>教材索引</small></span>
     </a>
     <div class="top-actions">
       <a class="ghost" href="flow.html">一頁流程圖</a>

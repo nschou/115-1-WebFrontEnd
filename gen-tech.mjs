@@ -30,6 +30,8 @@ const LECTURES = [
 
 const MEASURES = [
   ["六週教案（W11–W16）", "每週 3 小時、兩個技術主題、量測點", "00_六週教案.md"],
+  ["SDD clarify 教師講義", "Spec Kit 安裝、init、constitution、clarify 與交接界線", "../90_技術與架構/13_SDD clarify/00_講義.md"],
+  ["SDD clarify 學生操作手冊", "clarify.md、active spec 與第 21 單元 research 交接", "../90_技術與架構/13_SDD clarify/00_學生操作手冊.md"],
   ["crossover 任務設計", "同構任務、分組交換、rubric", "01_crossover任務設計.md"],
   ["前測／後測題本", "題本 A／B、rubric、施測說明", "02_前後測題本.md"],
   ["段考題本（無 AI＋AI 擴展）", "兩階段 60＋60、gap 算法", "03_段考題本.md"],
@@ -60,7 +62,7 @@ const html = `<!doctype html>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="技術與架構：W11–W16 十二講。">
-  <title>技術與架構｜服務設計到 Spec</title>
+  <title>技術與架構｜服務設計到 SDD(Spec-Driven-Development) AI協作</title>
   <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
@@ -96,7 +98,7 @@ ${LECTURES.map(row).join("\n")}
       <p><a class="primary" href="weeks.html">看每週流程</a> <a class="secondary" href="quiz.html">開始線上測驗</a>（15 分鐘，交卷後產生 PDF）</p>
       <table class="map-table">
         <tr><th>項目</th><th>說明</th><th>連結</th></tr>
-${MEASURES.map(([title, desc, file]) => `        <tr><td><b>${title}</b></td><td class="muted">${desc}</td><td><a class="secondary" href="reader.html?file=${enc(BASE + "實驗與量測/" + file)}">線上觀看</a></td></tr>`).join("\n")}
+${MEASURES.map(([title, desc, file]) => { const href = file.startsWith("../") ? file : BASE + "實驗與量測/" + file; return `        <tr><td><b>${title}</b></td><td class="muted">${desc}</td><td><a class="secondary" href="reader.html?file=${enc(href)}">線上觀看</a></td></tr>`; }).join("\n")}
       </table>
     </section>
     <footer class="site-footer">

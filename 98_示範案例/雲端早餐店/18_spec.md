@@ -11,8 +11,9 @@
 
 | 欄位 | 內容 |
 |---|---|
-| 版本 | v1.3（2026-11-13；補齊 25 AC、22 REQ 與 SDD 交接契約） |
-| 依據 | `01_market`、`02_persona`、`03_cjm`、`04_blueprint`（選項版）、`05_objects`、`06_infoflow`、`07_decisions`（SD-01–SD-11）、`08_service-design-baseline`、`09_DESIGN`、`09_DESIGN_audit.md`、`DESIGN-DISPLAY.md`、`10_tokens.css`、`11_service-requirements`、`12_role-tasks`、`13_UserStory-B`、`14_elements`、`15_UX`、`16_wireframes`、`17_UserStory-I_AC`、`validation/review-report.md` |
+| 版本 | v1.4（2026-12-09；完成 Spec Kit clarify，補足四端一致、S5→S6 責任與研究前未決邊界） |
+| 依據 | `01_market`、`02_persona`、`03_cjm`、`04_blueprint`（選項版）、`05_objects`、`06_infoflow`、`07_decisions`（SD-01–SD-11）、`08_service-design-baseline`、`09_DESIGN`、`09_DESIGN_audit.md`、`DESIGN-DISPLAY.md`、`10_tokens.css`、`11_service-requirements`、`12_role-tasks`、`13_UserStory-B`、`14_elements`、`15_UX`、`16_wireframes`、`17_UserStory-I_AC`、`validation/review-report.md`、`clarify.md` |
+
 | 讀者 | 業主、營運、設計、驗收 |
 | 章節 | 十章（見下） |
 
@@ -313,6 +314,7 @@
 - 各個 SCR 需要哪些資料，以及每個操作會造成哪些狀態轉換。
 - 付款失敗、通知未送達、連線中斷與缺貨時，使用者如何重試或改走替代路徑。
 
+
 ---
 
 ## 10. 附錄
@@ -400,3 +402,17 @@
 | US-B-08 | US-I-10 | AC-23 |
 | US-B-09 | US-I-09 | AC-11、AC-12、AC-22 |
 | US-B-10 | US-I-11 | AC-24、AC-25 |
+### G. Clarify 後的交接狀態
+
+本規格已完成第 11 週 clarify，交接狀態如下：
+
+| 項目 | 狀態 |
+|---|---|
+| 需求、角色、狀態、例外與驗收 | 已澄清；以本文件 §3、§5、§7 為準 |
+| 四端一致的可觀察內容 | 已定義；狀態、取餐號碼與櫃位不得互相矛盾 |
+| S5 → S6 責任 | 已確認；只有店長完成入櫃與通知後才能進入 S6 |
+| 通知失敗替代路徑 | 已確認；顧客改看店內取餐看板 |
+| 正式身分驗證、保存期限、多實例、斷線補送 | 尚待研究；不得在本規格猜定技術方案 |
+| 下一階段輸入 | `clarify.md`、本文件、前 10 週來源與 validation |
+
+本節只記錄需求澄清與交接狀態，不取代下一週的 `research.md`，也不提前選定技術方案。

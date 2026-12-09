@@ -51,6 +51,8 @@
 
   function renderStage() {
     var s = stageById(currentId());
+    var stageMark = document.getElementById("current-stage-mark");
+    if (stageMark) stageMark.textContent = s.id;
     var previous = data.stages[data.stages.indexOf(s) - 1];
     var next = data.stages[data.stages.indexOf(s) + 1];
     var relations = (data.relations || []).filter(function (r) { return r.from === s.id || r.to === s.id; });

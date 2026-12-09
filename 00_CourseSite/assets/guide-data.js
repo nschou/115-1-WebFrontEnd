@@ -14,8 +14,8 @@ window.GUIDE_DATA = {
     { id: "W5", title: "物件、決策與 Design", range: "05–10" },
     { id: "W6", title: "需求到 UX", range: "11–17" },
     { id: "W7", title: "Spec", range: "18" },
-    { id: "W11", title: "SDD clarify", range: "18_spec → research" },
-    { id: "W12", title: "架構研究", range: "research" },
+    { id: "W11", title: "SDD clarify（Spec Kit）", range: "18_spec → clarify.md" },
+    { id: "W12", title: "架構研究", range: "clarify.md → research.md" },
     { id: "W13", title: "方案設計", range: "plan" },
     { id: "W14", title: "工作切片與實作", range: "tasks → implement" },
     { id: "W15", title: "整合與驗證", range: "test → review" },
@@ -42,11 +42,10 @@ window.GUIDE_DATA = {
     { from: "13", to: "17", label: "US-B → US-I／AC 追溯" },
     { from: "15", to: "17", label: "UX 狀態 → AC 驗收" },
     { from: "17", to: "18", label: "路徑與 AC → 系統級 Spec" },
-    { from: "18", to: "20", label: "Spec → clarify 與 T0" },
-    { from: "20", to: "21", label: "研究問題 → 架構比較" },
-    { from: "18", to: "21", label: "Spec 約束 → research" },
+    { from: "18", to: "20", label: "Spec → init／constitution／clarify" },
+    { from: "20", to: "21", label: "clarify.md＋修改後 spec → research" },
     { from: "21", to: "22", label: "研究取捨 → plan" },
-    { from: "18", to: "22", label: "需求契約 → 共同架構" },
+    { from: "18", to: "22", label: "需求契約 → plan 邊界" },
     { from: "22", to: "23", label: "plan → 可驗收工作切片" },
     { from: "23", to: "24", label: "tasks → implement／verify" },
     { from: "18", to: "24", label: "AC → 整合驗證" },
@@ -80,16 +79,19 @@ window.GUIDE_DATA = {
       { label: "最終 18_spec", href: "../98_示範案例/雲端早餐店/18_spec.md" }
     ],
     "19": [
-      { label: "research.md 初稿", href: "../98_示範案例/雲端早餐店/research.md" }
+      { label: "技術與架構課程地圖", href: "../90_技術與架構/00_課程地圖.md" }
     ],
     "20": [
-      { label: "research.md 研究結論", href: "../98_示範案例/雲端早餐店/research.md" }
+      { label: "clarify.md 示範紀錄", href: "../98_示範案例/雲端早餐店/clarify.md" },
+      { label: "Clarify 後的 18_spec", href: "../98_示範案例/雲端早餐店/18_spec.md" },
+      { label: "SDD clarify 教師講義", href: "../90_技術與架構/13_SDD clarify/00_講義.md" },
+      { label: "SDD clarify 學生操作手冊", href: "../90_技術與架構/13_SDD clarify/00_學生操作手冊.md" }
     ],
     "21": [
-      { label: "plan.md 整合方案", href: "../98_示範案例/雲端早餐店/plan.md" }
+      { label: "research.md 研究結論", href: "../98_示範案例/雲端早餐店/research.md" }
     ],
     "22": [
-      { label: "tasks.md 工作切片", href: "../98_示範案例/雲端早餐店/tasks.md" }
+      { label: "plan.md 整合方案", href: "../98_示範案例/雲端早餐店/plan.md" }
     ],
     "23": [
       { label: "Prototype 與驗證入口", href: "../00_學生發布版/98_示範案例/雲端早餐店/16_wireframes/prototype/index.html" },
@@ -563,10 +565,10 @@ UX、Prototype 與 validation：
     {
       id: "18", week: "W7", title: "Specification", file: "18_spec.md",
       question: "如何交付完整、可追溯的業務規格？",
-      goal: "將 `01_market.md`～`18_spec.md` 的完整證據鏈收斂成服務級總規格；`18_spec.md` 同時是本課程系統級的 SDD `spec.md`，第 11 週 clarify 後進入整體 `research.md`。",
+      goal: "將 `01_market.md`～`18_spec.md` 的完整證據鏈收斂成服務級總規格；`18_spec.md` 是本課程系統級的 SDD `spec.md`，第 11 週先用 Spec Kit 啟動、建立憲章並完成 clarify。",
       inputs: ["01–18", "validation", "Design audit", "Prototype 證據"],
       outputs: "`18_spec.md`：整個服務的需求、來源、驗收、限制、證據索引與垂直切片入口。",
-      handoff: "以完成的系統級 `18_spec.md` 交給第 11 週 clarify 與整體 `research.md`；功能切片留在同一份 spec、plan、tasks，不另建立平行 spec。",
+      handoff: "以完成的系統級 `18_spec.md` 交給第 11 週 Spec Kit clarify；第 11 週完成 `clarify.md` 與修改後 spec，下一週才進入 `research.md`。功能切片留在同一份 spec、plan、tasks，不另建立平行 spec。",
       traps: ["第一次在 Spec 決定服務規則", "把技術架構偷偷寫進業務需求", "複製貼上造成矛盾", "把跨功能系統切成彼此獨立的 spec／plan，造成整合斷裂"],
       docs: ["../98_示範案例/雲端早餐店/18_spec.md", "../00_學生發布版/98_示範案例/雲端早餐店/18_spec.md", "../07_W07_Spec/18_spec/18_spec_README.md"],
       prompt: String.raw`${"{{共用規則}}"}
@@ -600,58 +602,68 @@ UX、Prototype 與 validation：
       prompt: "請根據我提供的 18_spec.md 與 research 的問題清單，幫我列出架構評估要回答的五個問題：哪一層、什麼限制、可選方案、代價、何時翻案。每個方案都要標明對應的需求與非功能條件；沒有依據的內容標為待確認，不要自行補出數字或供應商。最後輸出一張決策矩陣（準則、權重、評分）與一篇 ADR 草稿。"
     },
     {
-      id: "20", week: "W11", title: "SDD clarify 與架構研究啟動", file: "research.md",
-      question: "如何從完整證據鏈澄清系統級規格，找出跨功能關係與第一個垂直切片？",
-      goal: "以 18_spec.md、Prototype、Design、UX 與 validation 建立 T0，澄清需求意圖、限制、例外、共同資料與架構研究問題。",
-      inputs: ["18_spec.md", "Prototype", "Design／UX", "validation"],
-      outputs: "18_spec.md 澄清紀錄、架構研究問題清單、research.md 初稿與 T0 基線。",
-      handoff: "把已澄清的系統需求與研究問題交給 W12 完成整體架構研究。",
-      traps: ["把技術偏好當成需求", "把功能拆成平行 spec", "沒有留下 T0", "把未決事項寫成正式規則"],
-      docs: ["../98_示範案例/雲端早餐店/18_spec.md", "../98_示範案例/雲端早餐店/research.md", "../00_AI輔助教學計畫對應與課程執行方案.md"],
+      id: "20", week: "W11", title: "SDD clarify｜clarify.md & modify spec.md", file: "clarify.md & modify spec.md",
+      question: "如何用 Spec Kit 找出 spec.md 中會影響需求、狀態、角色與驗收的歧義？",
+      goal: "完成第一次 Spec Kit 操作：安裝 CLI、執行 init、建立 constitution，使用 clarify 逐題檢查 active spec，產出澄清紀錄並修改 spec；本週不寫 research.md。",
+      inputs: ["18_spec.md", "Prototype", "Design／UX", "validation", "Git baseline"],
+      outputs: ".specify/memory/constitution.md、clarify.md、修改後的 active spec.md、同步確認的 18_spec.md、交給第 21 單元的 research questions。",
+      handoff: "把 clarify.md、修改後 spec、constitution、來源證據與未決研究問題交給 W12；第 21 單元才開始撰寫 research.md。",
+      traps: ["把 /speckit.clarify 當成終端機指令", "未保存 baseline 就使用 init --force", "把技術偏好當成需求", "只寫 clarify.md 卻沒有修改 spec", "本週提前產生 research.md 結論"],
+      docs: ["../98_示範案例/雲端早餐店/18_spec.md", "../98_示範案例/雲端早餐店/clarify.md", "../90_技術與架構/13_SDD clarify/00_講義.md", "../90_技術與架構/13_SDD clarify/00_學生操作手冊.md"],
       prompt: String.raw`${"{{共用規則}}"}
 
-本次階段：系統級 18_spec.md clarify 與 research.md 啟動
-請先閱讀完整證據鏈與 validation：
-{{貼上 18_spec.md、Prototype、Design、UX 與 validation 摘要}}
+本次階段：SDD clarify｜clarify.md & modify spec.md
+本週只做到 clarify，不撰寫 research.md，也不選定技術方案。
 
-請依序輸出：
-1. 已知需求意圖、跨功能關係、限制、例外與不做範圍。
-2. 仍然矛盾、缺資料或需要人工決定的問題。
-3. 第一個垂直切片與它涵蓋的 AC。
-4. research questions；每題標示來源、影響與需要比較的方案。
-5. T0：不用 AI 時，我應該能解釋的需求與架構風險。
+請先檢查：
+1. 我是否已在終端機安裝 specify-cli、執行 specify version、specify init 與 specify check？
+2. 我是否已在 agent 對話執行 /speckit.constitution，並讓 constitution 只保留跨功能、長期有效、可檢查的原則？
+3. active spec.md 的實際路徑是什麼？它是否以 18_spec.md 為上游基線？
 
-不要直接選定技術；先把研究問題與決策門寫清楚。`
+接著執行 /speckit.clarify：
+1. 一次只問一題，最多五題。
+2. 優先處理會改變角色、狀態、例外、資料邊界、驗收或垂直切片的歧義。
+3. 每個答案都要回寫 active spec.md，不能只寫在 clarify.md。
+4. 技術選型、部署、多實例、保存期限等不能從需求安全推測的問題，列為第 21 單元 research input。
+5. 產出 clarify.md：記錄問題、答案、依據、修改位置、未決事項與人工檢查。
+
+輸出順序：環境與 baseline → constitution → clarify 問題與回答 → 修改後 spec.md → clarify.md → 第 21 單元研究問題。`
     },
     {
       id: "21", week: "W12", title: "整體架構研究", file: "research.md",
       question: "哪些架構選擇能滿足需求、時效、一致性與降級條件？",
-      goal: "比較資訊架構與技術方案，說明來源、替代方案、取捨、風險與尚待決定的邊界。",
-      inputs: ["18_spec.md", "research questions", "Design／UX／Prototype 約束"],
+      goal: "以 `clarify.md` 與修改後的 `spec.md` 為研究邊界，比較資訊架構與技術方案，說明來源、替代方案、取捨、風險與尚待決定的邊界。",
+      inputs: [".specify/memory/constitution.md", "clarify.md", "修改後的 spec.md／18_spec.md", "Design／UX／Prototype 約束"],
       outputs: "完整 research.md、決策矩陣、來源、取捨理由與未決風險。",
-      handoff: "把已研究的架構選擇與限制交給 W13 形成整合 plan.md。",
-      traps: ["只列工具名稱沒有取捨", "引用沒有回到需求", "把示範限制寫成正式業務規則", "忽略降級與競爭條件"],
-      docs: ["../98_示範案例/雲端早餐店/18_spec.md", "../98_示範案例/雲端早餐店/research.md", "../00_AI輔助教學計畫對應與課程執行方案.md"],
+      handoff: "把已研究的架構選擇與限制交給 W13 形成整合 plan.md；不得回頭用技術選擇改寫已確認的業務需求。",
+      traps: ["跳過 clarify 直接研究", "只列工具名稱沒有取捨", "引用沒有回到需求", "把示範限制寫成正式業務規則", "忽略降級與競爭條件"],
+      docs: ["../98_示範案例/雲端早餐店/18_spec.md", "../98_示範案例/雲端早餐店/clarify.md", "../98_示範案例/雲端早餐店/research.md", "../00_AI輔助教學計畫對應與課程執行方案.md"],
       prompt: String.raw`${"{{共用規則}}"}
 
-本次階段：research.md
-系統需求與研究問題：
-{{貼上 18_spec.md 的架構輸入契約與 research questions}}
+本次階段：research.md（第 21 單元；第 20 單元已完成 clarify）
+輸入：
+{{貼上 constitution.md、clarify.md、修改後的 spec.md、Design／UX／Prototype 約束與研究問題}}
 
-請對每個研究問題建立比較表：
+請先確認：
+1. 每個研究問題都能回指 clarify.md 或 spec.md 的來源與影響。
+2. 不能把已確認的業務規則重新當成技術偏好。
+3. 未決問題要保留決策門，不可用猜測填空。
+
+再對每個研究問題建立比較表：
 1. 候選方案與適用條件。
 2. 對時效、一致性、唯一性、冪等、降級、可維護性的影響。
 3. 來源與證據。
 4. 採用、拒絕或保留的理由。
 5. 對 plan.md、資料模型、契約與測試的影響。
 
-不替未決的業務規則做決定；示範限制要和正式生產決策分開。`
+輸出完整 research.md；不重新設計服務，不把示範限制寫成正式業務規則。`
+
     },
     {
       id: "22", week: "W13", title: "整合方案設計", file: "plan.md",
       question: "如何把 spec 與 research 轉成可實作、可驗證的共同架構？",
       goal: "建立元件與資料流邊界、資料模型、命令／回應／事件契約、交易策略、降級與驗證方案。",
-      inputs: ["18_spec.md", "research.md", "Design／UX／Prototype 約束"],
+      inputs: [".specify/memory/constitution.md", "clarify.md", "修改後的 spec.md／18_spec.md", "research.md", "Design／UX／Prototype 約束"],
       outputs: "plan.md、data-model、contracts、quickstart 與風險／回退方案。",
       handoff: "把整合方案交給 W14 切出可獨立驗收的工作。",
       traps: ["plan 重新定義需求", "缺少錯誤與中斷路徑", "只畫架構不定義契約", "沒有驗證命令"],
@@ -660,7 +672,7 @@ UX、Prototype 與 validation：
 
 本次階段：plan.md
 輸入：
-{{貼上 18_spec.md、research.md、Design／UX／Prototype 約束}}
+{{貼上 constitution.md、clarify.md、修改後的 spec.md、research.md、Design／UX／Prototype 約束}}
 
 請建立整合方案：
 1. 元件、資料流與責任邊界。
@@ -724,7 +736,7 @@ UX、Prototype 與 validation：
       id: "25", week: "W16", title: "T1、成果發表與反思", file: "T1 / reflection",
       question: "離開 AI 後，能否解釋架構、定位錯誤並說明取捨？",
       goal: "完成無 AI 後測、成果發表與個人反思，對照 T0／T1、AI 加速與誤導、驗證方法與研究限制。",
-      inputs: ["T0 基線", "成品與驗證證據", "18_spec.md", "research.md", "plan.md", "tasks.md"],
+      inputs: ["T0 基線", "成品與驗證證據", ".specify/memory/constitution.md", "clarify.md", "18_spec.md", "research.md", "plan.md", "tasks.md"],
       outputs: "T1 作答、成果展示、個人反思與資料封存。",
       handoff: "把學習結果、限制與可重現證據封存，作為下一輪課程改善依據。",
       traps: ["把作品展示當成學習證據", "只描述 AI 做了什麼", "沒有比較 T0／T1", "沒有說明如何驗證"],
@@ -761,9 +773,12 @@ window.GUIDE_SESSION = {
     extra: [ { label: "第 0 講：開發環境", href: "reader.html?file=" + encodeURIComponent("../90_技術與架構/00_開發環境/00_講義.md") }, { label: "環境手冊", href: "reader.html?file=" + encodeURIComponent("../90_技術與架構/00_開發環境/00_學生操作手冊.md") }, { label: "每週流程", href: "weeks.html" }, { label: "課程地圖", href: "reader.html?file=" + encodeURIComponent("../90_技術與架構/00_課程地圖.md") } ]
   },
   "20": {
-    pre: "quiz.html?set=T0", post: "quiz.html?set=W11post",
-    links: [ { label: "每週流程", href: "weeks.html" } ],
-    homework: "../90_技術與架構/實驗與量測/04a_作業單_R1.md"
+    pre: "quiz.html?set=U20pre",
+    links: [
+      { label: "SDD clarify 教師講義", href: "reader.html?file=" + encodeURIComponent("../90_技術與架構/13_SDD clarify/00_講義.md") },
+      { label: "SDD clarify 學生操作手冊", href: "reader.html?file=" + encodeURIComponent("../90_技術與架構/13_SDD clarify/00_學生操作手冊.md") }
+    ],
+    post: "quiz.html?set=U20post"
   },
   "21": {
     pre: "quiz.html?set=W12pre", post: "quiz.html?set=W12post",

@@ -29,6 +29,26 @@ window.QUIZ_DATA = {
         { id:"W11p-4", type:"short", text:"（不可使用 AI）寫出瀏覽器渲染路徑六步中的任三步。", noAI:true },
         { id:"W11p-5", type:"single", text:"Next.js（React 的應用框架）主要負責什麼？", options:["路由與渲染","資料庫","樣式","版本控制"] }
       ] },
+    { id: "U20pre", kind: "pre", aiAllowed: false, minutes: 15,
+      title: "第 20 單元前測：Spec Kit 與 clarify",
+      note: "本份不可使用 AI。先依目前理解作答，不查資料；不會的題目寫下你會如何確認。",
+      questions: [
+        { id:"U20pre-1", type:"single", text:"在既有專案中，`specify init` 的主要作用是什麼？", options:["建立 Spec Kit 工作區與 agent 命令","直接選定資料庫與應用程式介面","自動完成所有需求澄清","把研究結論寫入 research.md"] },
+        { id:"U20pre-2", type:"short", text:"constitution（專案憲章）與 spec（需求規格）各自負責什麼？請各寫一句。" },
+        { id:"U20pre-3", type:"single", text:"哪個順序符合本單元的 Spec Kit 操作流程？", options:["clarify → init → constitution → 安裝","安裝 → init → constitution → clarify","constitution → research → init → clarify","init → plan → clarify → 安裝"] },
+        { id:"U20pre-4", type:"short", text:"clarify 找到需求歧義後，除了留下問題紀錄，還應該修改哪一份文件？" },
+        { id:"U20pre-5", type:"short", text:"為什麼本單元完成 clarify 後，還不能直接宣稱 research.md 已完成？" }
+      ] },
+    { id: "U20post", kind: "post", aiAllowed: true, minutes: 15,
+      title: "第 20 單元後測：clarify.md & modify spec.md",
+      note: "本份可使用 AI；第 4 題不可使用 AI。交卷前請準備 Spec Kit 版本與 token 截圖。",
+      questions: [
+        { id:"U20post-1", type:"short", text:"請依序寫出既有專案第一次操作 Spec Kit 的四個步驟：安裝、init、constitution、clarify。" },
+        { id:"U20post-2", type:"single", text:"在非空專案執行 `specify init --here --force` 前，最重要的動作是什麼？", options:["先建立可審查的 Git baseline 並準備檢視 diff","先刪除所有既有 Markdown","先選定 React 與資料庫","先直接執行 research.md"] },
+        { id:"U20post-3", type:"short", text:"一個 clarify 答案至少要留下哪三類證據，才能讓教師檢查它真的改變了 spec？" },
+        { id:"U20post-4", type:"short", text:"（不可使用 AI）說明 `clarify.md`、`spec.md` 與 `research.md` 在第 20 與第 21 單元的先後關係。", noAI:true },
+        { id:"U20post-5", type:"single", text:"若 Spec Kit 找不到要檢查的文件，首先應檢查哪一項？", options:["active feature directory 是否包含 `spec.md`","是否已經選好 WebSocket","是否已經完成 tasks.md","是否已經部署到 GitHub Pages"] }
+      ] },
     { id: "W12pre", kind: "pre", aiAllowed: false, minutes: 15,
       title: "W12 前測：樣式策略與前端狀態",
       note: "本份不可使用 AI。第 4 題是上週（W11）的保留題。",

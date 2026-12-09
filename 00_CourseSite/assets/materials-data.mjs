@@ -33,6 +33,8 @@ export const MATERIALS = [
   { audience: "ref", type: "方法", group: "方法", title: "名詞展開（30+ 條）", desc: "四端／六態／冪等／降級／單一狀態來源…一句話展開", href: "../98_示範案例/雲端早餐店/00_名詞展開_過度濃縮用語.md", kind: "doc" }
   ,{ audience: "learn", type: "工具", group: "工具", title: "工具與檢查腳本（下載與執行）", desc: "三個 .mjs 放 tools/、在哪個目錄跑、參數與常見錯誤", href: "../tools/README.md", kind: "doc" }
   ,{ audience: "ref", type: "導覽", group: "導覽", title: "示範案例走讀（01 → 18）", desc: "照順序看一次案例：每份回答什麼、下一份接什麼", href: "case.html", kind: "page" }
+  ,{ audience: "teach", type: "講義", group: "SDD clarify", title: "第 20 單元講義：SDD clarify", desc: "Spec Kit 安裝、init、constitution、clarify.md 與 modify spec.md", href: "../90_技術與架構/13_SDD clarify/00_講義.md", kind: "doc" }
+  ,{ audience: "learn", type: "操作手冊", group: "SDD clarify", title: "第 20 單元手冊：clarify.md & modify spec.md", desc: "逐步完成安裝、憲章、clarify、spec 同步與第 21 單元交接", href: "../90_技術與架構/13_SDD clarify/00_學生操作手冊.md", kind: "doc" }
   ,{ audience: "teach", type: "講義", group: "技術與架構", title: "技術與架構：課程地圖（W11–W16）", desc: "八項主題檢視、P0/P1、十二講、台灣用語對照", href: "../90_技術與架構/00_課程地圖.md", kind: "doc" }
   ,{ audience: "teach", type: "講義", group: "技術與架構", title: "第 1 講講義：全端地圖與請求生命週期", desc: "四層、八步、狀態碼、HTTPS/CORS、快取、拆解 1 秒", href: "../90_技術與架構/01_全端地圖與請求生命週期/00_講義.md", kind: "doc" }
   ,{ audience: "learn", type: "操作手冊", group: "技術與架構", title: "第 1 講手冊：全端地圖與請求生命週期", desc: "六個步驟，每步有「這樣算完成」", href: "../90_技術與架構/01_全端地圖與請求生命週期/00_學生操作手冊.md", kind: "doc" }
