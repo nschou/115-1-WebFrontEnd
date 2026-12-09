@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="每週流程：前測、教學、後測、作業，全部在同一個網站完成。">
-  <title>每週流程｜從SD到SDD的AI協作軟體開發</title>
+  <meta name="description" content="SDD 每週流程：前測、教材、產出、後測與交接。">
+  <title>SDD 每週流程｜從SD到SDD的AI協作軟體開發</title>
   <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
@@ -24,82 +24,82 @@
   <main class="doc-shell">
     <section class="panel page-doc">
       <p class="eyebrow">WEEKLY FLOW</p>
-      <h1>每週流程：15 前測 → 教學 → 15 後測 → 作業</h1>
-      <p class="lead">上課不用離開這個網站：前測與後測在 <b>quiz.html</b>，講義與手冊用閱讀器打開，作業單在這裡領取。只有「使用 AI 與其他工具」需要切換視窗。</p>
-      <p><a class="primary" href="quiz.html">測驗列表</a> <a class="secondary" href="tech.html">12 講總覽</a> <a class="secondary" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F%E5%AF%A6%E9%A9%97%E8%88%87%E9%87%8F%E6%B8%AC%2F00_%E5%85%AD%E9%80%B1%E6%95%99%E6%A1%88.md">六週教案</a></p>
-      <p class="note-line">前測不可使用 AI；後測可用 AI（交卷前要截圖 token）。</p>
-      <div class="callout"><b>開課前先完成：第 0 講（開發環境）</b><br>Bun、Next.js、Prisma、Neon、Tailwind 裝好再上 W11；<a class="secondary" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F00_%E9%96%8B%E7%99%BC%E7%92%B0%E5%A2%83%2F00_%E5%AD%B8%E7%94%9F%E6%93%8D%E4%BD%9C%E6%89%8B%E5%86%8A.md">環境手冊</a> <a class="ghost" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F00_%E9%96%8B%E7%99%BC%E7%92%B0%E5%A2%83%2F00_%E8%AC%9B%E7%BE%A9.md">第 0 講講義</a></div>每份 15 分鐘，時間到自動交卷並產生 PDF。</p>
+      <h1>SDD 每週流程：前測 → 講義／手冊 → 產出 → 後測 → 交接</h1>
+      <p class="lead">每週從前一階段的文件開始，依序完成前測、講義、操作手冊、實作產出、後測與交接。技術與架構十二講請先從 <a href="tech.html">第 19 階段</a>進入。</p>
+      <p><a class="primary" href="quiz.html">測驗列表</a> <a class="secondary" href="tech.html">技術架構十二講</a> <a class="secondary" href="index.html#stage-20">SDD 階段導覽</a></p>
+      <p class="note-line">第 20–24 單元前測不可使用 AI；後測依單元規則使用 AI。第 25 單元 T1 不使用 AI。</p>
+      <div class="callout"><b>開課前先完成：第 19 階段技術與架構</b><br>先理解請求生命週期、渲染、狀態、資料、契約、權限、即時更新與一致性，再依 W11–W16 完成 SDD 文件鏈。</div>
     </section>
 
       <article class="week-card">
-        <div class="week-head"><b>W11</b><span>H1：訂單狀態頁；知情同意、ARCS 前測、T0 基線</span></div>
+        <div class="week-head"><b>W11</b><span>第 20 單元：安裝 Spec Kit、init、constitution、clarify，修改 spec；不寫 research。</span></div>
         <table class="map-table">
           <tr><th>時間</th><th>做什麼</th><th>入口</th></tr>
-          <tr><td>0–15</td><td><b>前測</b>（不可使用 AI）：前測（全範圍基線）</td><td><a class="primary" href="quiz.html?set=T0">開始前測</a></td></tr>
-          <tr><td>15–60</td><td>講義 1＋實作</td><td><a class="secondary" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F01_%E5%85%A8%E7%AB%AF%E5%9C%B0%E5%9C%96%E8%88%87%E8%AB%8B%E6%B1%82%E7%94%9F%E5%91%BD%E9%80%B1%E6%9C%9F%2F00_%E8%AC%9B%E7%BE%A9.md">講義</a> <a class="ghost" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F01_%E5%85%A8%E7%AB%AF%E5%9C%B0%E5%9C%96%E8%88%87%E8%AB%8B%E6%B1%82%E7%94%9F%E5%91%BD%E9%80%B1%E6%9C%9F%2F00_%E5%AD%B8%E7%94%9F%E6%93%8D%E4%BD%9C%E6%89%8B%E5%86%8A.md">手冊</a></td></tr>
-          <tr><td>60–105</td><td>講義 2＋實作</td><td><a class="secondary" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F02_%E7%80%8F%E8%A6%BD%E5%99%A8%E8%88%87%E6%B8%B2%E6%9F%93%E8%B7%AF%E5%BE%91%2F00_%E8%AC%9B%E7%BE%A9.md">講義</a> <a class="ghost" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F02_%E7%80%8F%E8%A6%BD%E5%99%A8%E8%88%87%E6%B8%B2%E6%9F%93%E8%B7%AF%E5%BE%91%2F00_%E5%AD%B8%E7%94%9F%E6%93%8D%E4%BD%9C%E6%89%8B%E5%86%8A.md">手冊</a></td></tr>
-          <tr><td>105–120</td><td><b>後測</b>（可用 AI）</td><td><a class="primary" href="quiz.html?set=W11post">開始後測</a></td></tr>
-          <tr><td>120–180</td><td>實作、問答、作業說明</td><td><a class="secondary" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F%E5%AF%A6%E9%A9%97%E8%88%87%E9%87%8F%E6%B8%AC%2F04a_%E4%BD%9C%E6%A5%AD%E5%96%AE_R1.md">本週作業單</a></td></tr>
+          <tr><td>0–15</td><td><b>前測</b>（依本週規則）</td><td><a class="primary" href="quiz.html?set=U20pre">開始</a></td></tr>
+          <tr><td>15–60</td><td>SDD clarify：clarify.md & modify spec.md</td><td><a class="secondary" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F13_SDD%20clarify%2F00_%E8%AC%9B%E7%BE%A9.md">講義</a> <a class="ghost" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F13_SDD%20clarify%2F00_%E5%AD%B8%E7%94%9F%E6%93%8D%E4%BD%9C%E6%89%8B%E5%86%8A.md">手冊</a></td></tr>
+          <tr><td>60–105</td><td>依輸入文件完成本週產出</td><td><a class="secondary" href="reader.html?file=..%2F98_%E7%A4%BA%E7%AF%84%E6%A1%88%E4%BE%8B%2F%E9%9B%B2%E7%AB%AF%E6%97%A9%E9%A4%90%E5%BA%97%2F18_spec.md">輸入</a> <a class="ghost" href="reader.html?file=..%2F98_%E7%A4%BA%E7%AF%84%E6%A1%88%E4%BE%8B%2F%E9%9B%B2%E7%AB%AF%E6%97%A9%E9%A4%90%E5%BA%97%2Fclarify.md">產出</a></td></tr>
+          <tr><td>105–120</td><td><b>後測</b>（可使用 AI）</td><td><a class="primary" href="quiz.html?set=U20post">開始後測</a></td></tr>
+          <tr><td>120–180</td><td>整理證據、問答與下週交接</td><td><a class="secondary" href="index.html#stage-20">階段導覽</a></td></tr>
         </table>
       </article>
 
       <article class="week-card">
-        <div class="week-head"><b>W12</b><span>H2：樣式策略與資料流；前測含 W11 保留題</span></div>
+        <div class="week-head"><b>W12</b><span>第 21 單元：研究問題、候選方案、證據、取捨與決策門。</span></div>
         <table class="map-table">
           <tr><th>時間</th><th>做什麼</th><th>入口</th></tr>
-          <tr><td>0–15</td><td><b>前測</b>（不可使用 AI）</td><td><a class="primary" href="quiz.html?set=W12pre">開始前測</a></td></tr>
-          <tr><td>15–60</td><td>講義 3＋實作</td><td><a class="secondary" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F03_%E6%A8%A3%E5%BC%8F%E7%AD%96%E7%95%A5%2F00_%E8%AC%9B%E7%BE%A9.md">講義</a> <a class="ghost" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F03_%E6%A8%A3%E5%BC%8F%E7%AD%96%E7%95%A5%2F00_%E5%AD%B8%E7%94%9F%E6%93%8D%E4%BD%9C%E6%89%8B%E5%86%8A.md">手冊</a></td></tr>
-          <tr><td>60–105</td><td>講義 4＋實作</td><td><a class="secondary" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F04_React%E8%88%87%E7%8B%80%E6%85%8B%2F00_%E8%AC%9B%E7%BE%A9.md">講義</a> <a class="ghost" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F04_React%E8%88%87%E7%8B%80%E6%85%8B%2F00_%E5%AD%B8%E7%94%9F%E6%93%8D%E4%BD%9C%E6%89%8B%E5%86%8A.md">手冊</a></td></tr>
-          <tr><td>105–120</td><td><b>後測</b>（可用 AI）</td><td><a class="primary" href="quiz.html?set=W12post">開始後測</a></td></tr>
-          <tr><td>120–180</td><td>實作、問答、作業說明</td><td><a class="secondary" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F%E5%AF%A6%E9%A9%97%E8%88%87%E9%87%8F%E6%B8%AC%2F04d_%E4%BD%9C%E6%A5%AD%E5%96%AE_H2.md">本週作業單</a></td></tr>
+          <tr><td>0–15</td><td><b>前測</b>（依本週規則）</td><td><a class="primary" href="quiz.html?set=U21pre">開始</a></td></tr>
+          <tr><td>15–60</td><td>架構研究：research.md</td><td><a class="secondary" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F14_SDD%20research%2F00_%E8%AC%9B%E7%BE%A9.md">講義</a> <a class="ghost" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F14_SDD%20research%2F00_%E5%AD%B8%E7%94%9F%E6%93%8D%E4%BD%9C%E6%89%8B%E5%86%8A.md">手冊</a></td></tr>
+          <tr><td>60–105</td><td>依輸入文件完成本週產出</td><td><a class="secondary" href="reader.html?file=..%2F98_%E7%A4%BA%E7%AF%84%E6%A1%88%E4%BE%8B%2F%E9%9B%B2%E7%AB%AF%E6%97%A9%E9%A4%90%E5%BA%97%2Fclarify.md">輸入</a> <a class="ghost" href="reader.html?file=..%2F98_%E7%A4%BA%E7%AF%84%E6%A1%88%E4%BE%8B%2F%E9%9B%B2%E7%AB%AF%E6%97%A9%E9%A4%90%E5%BA%97%2Fresearch.md">產出</a></td></tr>
+          <tr><td>105–120</td><td><b>後測</b>（可使用 AI）</td><td><a class="primary" href="quiz.html?set=U21post">開始後測</a></td></tr>
+          <tr><td>120–180</td><td>整理證據、問答與下週交接</td><td><a class="secondary" href="index.html#stage-21">階段導覽</a></td></tr>
         </table>
       </article>
 
       <article class="week-card">
-        <div class="week-head"><b>W13</b><span>H3：結構定義與錯誤；前測含 W12 保留題</span></div>
+        <div class="week-head"><b>W13</b><span>第 22 單元：責任邊界、資料模型、契約、狀態與第一個垂直切片。</span></div>
         <table class="map-table">
           <tr><th>時間</th><th>做什麼</th><th>入口</th></tr>
-          <tr><td>0–15</td><td><b>前測</b>（不可使用 AI）</td><td><a class="primary" href="quiz.html?set=W13pre">開始前測</a></td></tr>
-          <tr><td>15–60</td><td>講義 5＋實作</td><td><a class="secondary" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F05_TypeScript%E8%88%87Zod%2F00_%E8%AC%9B%E7%BE%A9.md">講義</a> <a class="ghost" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F05_TypeScript%E8%88%87Zod%2F00_%E5%AD%B8%E7%94%9F%E6%93%8D%E4%BD%9C%E6%89%8B%E5%86%8A.md">手冊</a></td></tr>
-          <tr><td>60–105</td><td>講義 6＋實作</td><td><a class="secondary" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F06_%E8%B3%87%E6%96%99%E6%A8%A1%E5%9E%8B%E8%88%87ORM%2F00_%E8%AC%9B%E7%BE%A9.md">講義</a> <a class="ghost" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F06_%E8%B3%87%E6%96%99%E6%A8%A1%E5%9E%8B%E8%88%87ORM%2F00_%E5%AD%B8%E7%94%9F%E6%93%8D%E4%BD%9C%E6%89%8B%E5%86%8A.md">手冊</a></td></tr>
-          <tr><td>105–120</td><td><b>後測</b>（可用 AI）</td><td><a class="primary" href="quiz.html?set=W13post">開始後測</a></td></tr>
-          <tr><td>120–180</td><td>實作、問答、作業說明</td><td><a class="secondary" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F%E5%AF%A6%E9%A9%97%E8%88%87%E9%87%8F%E6%B8%AC%2F04e_%E4%BD%9C%E6%A5%AD%E5%96%AE_H3.md">本週作業單</a></td></tr>
+          <tr><td>0–15</td><td><b>前測</b>（依本週規則）</td><td><a class="primary" href="quiz.html?set=U22pre">開始</a></td></tr>
+          <tr><td>15–60</td><td>整合方案：plan.md</td><td><a class="secondary" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F15_SDD%20plan%2F00_%E8%AC%9B%E7%BE%A9.md">講義</a> <a class="ghost" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F15_SDD%20plan%2F00_%E5%AD%B8%E7%94%9F%E6%93%8D%E4%BD%9C%E6%89%8B%E5%86%8A.md">手冊</a></td></tr>
+          <tr><td>60–105</td><td>依輸入文件完成本週產出</td><td><a class="secondary" href="reader.html?file=..%2F98_%E7%A4%BA%E7%AF%84%E6%A1%88%E4%BE%8B%2F%E9%9B%B2%E7%AB%AF%E6%97%A9%E9%A4%90%E5%BA%97%2Fresearch.md">輸入</a> <a class="ghost" href="reader.html?file=..%2F98_%E7%A4%BA%E7%AF%84%E6%A1%88%E4%BE%8B%2F%E9%9B%B2%E7%AB%AF%E6%97%A9%E9%A4%90%E5%BA%97%2Fplan.md">產出</a></td></tr>
+          <tr><td>105–120</td><td><b>後測</b>（可使用 AI）</td><td><a class="primary" href="quiz.html?set=U22post">開始後測</a></td></tr>
+          <tr><td>120–180</td><td>整理證據、問答與下週交接</td><td><a class="secondary" href="index.html#stage-22">階段導覽</a></td></tr>
         </table>
       </article>
 
       <article class="week-card">
-        <div class="week-head"><b>W14</b><span>H4：契約與連線策略；前測含 W13 保留題</span></div>
+        <div class="week-head"><b>W14</b><span>第 23 單元：依賴順序、可驗收 task、受控 AI 實作與證據。</span></div>
         <table class="map-table">
           <tr><th>時間</th><th>做什麼</th><th>入口</th></tr>
-          <tr><td>0–15</td><td><b>前測</b>（不可使用 AI）</td><td><a class="primary" href="quiz.html?set=W14pre">開始前測</a></td></tr>
-          <tr><td>15–60</td><td>講義 7＋實作</td><td><a class="secondary" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F07_%E8%B3%87%E6%96%99%E5%BA%AB%E8%88%87serverless%2F00_%E8%AC%9B%E7%BE%A9.md">講義</a> <a class="ghost" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F07_%E8%B3%87%E6%96%99%E5%BA%AB%E8%88%87serverless%2F00_%E5%AD%B8%E7%94%9F%E6%93%8D%E4%BD%9C%E6%89%8B%E5%86%8A.md">手冊</a></td></tr>
-          <tr><td>60–105</td><td>講義 8＋實作</td><td><a class="secondary" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F08_REST%E5%A5%91%E7%B4%84%E8%88%87%E9%8C%AF%E8%AA%A4%E8%99%95%E7%90%86%2F00_%E8%AC%9B%E7%BE%A9.md">講義</a> <a class="ghost" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F08_REST%E5%A5%91%E7%B4%84%E8%88%87%E9%8C%AF%E8%AA%A4%E8%99%95%E7%90%86%2F00_%E5%AD%B8%E7%94%9F%E6%93%8D%E4%BD%9C%E6%89%8B%E5%86%8A.md">手冊</a></td></tr>
-          <tr><td>105–120</td><td><b>後測</b>（可用 AI）</td><td><a class="primary" href="quiz.html?set=W14post">開始後測</a></td></tr>
-          <tr><td>120–180</td><td>實作、問答、作業說明</td><td><a class="secondary" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F%E5%AF%A6%E9%A9%97%E8%88%87%E9%87%8F%E6%B8%AC%2F04b_%E4%BD%9C%E6%A5%AD%E5%96%AE_R2.md">本週作業單</a></td></tr>
+          <tr><td>0–15</td><td><b>前測</b>（依本週規則）</td><td><a class="primary" href="quiz.html?set=U23pre">開始</a></td></tr>
+          <tr><td>15–60</td><td>工作切片：tasks.md</td><td><a class="secondary" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F16_SDD%20tasks%2F00_%E8%AC%9B%E7%BE%A9.md">講義</a> <a class="ghost" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F16_SDD%20tasks%2F00_%E5%AD%B8%E7%94%9F%E6%93%8D%E4%BD%9C%E6%89%8B%E5%86%8A.md">手冊</a></td></tr>
+          <tr><td>60–105</td><td>依輸入文件完成本週產出</td><td><a class="secondary" href="reader.html?file=..%2F98_%E7%A4%BA%E7%AF%84%E6%A1%88%E4%BE%8B%2F%E9%9B%B2%E7%AB%AF%E6%97%A9%E9%A4%90%E5%BA%97%2Fplan.md">輸入</a> <a class="ghost" href="reader.html?file=..%2F98_%E7%A4%BA%E7%AF%84%E6%A1%88%E4%BE%8B%2F%E9%9B%B2%E7%AB%AF%E6%97%A9%E9%A4%90%E5%BA%97%2Ftasks.md">產出</a></td></tr>
+          <tr><td>105–120</td><td><b>後測</b>（可使用 AI）</td><td><a class="primary" href="quiz.html?set=U23post">開始後測</a></td></tr>
+          <tr><td>120–180</td><td>整理證據、問答與下週交接</td><td><a class="secondary" href="index.html#stage-23">階段導覽</a></td></tr>
         </table>
       </article>
 
       <article class="week-card">
-        <div class="week-head"><b>W15</b><span>H5：權限與即時選型；埋錯測驗</span></div>
+        <div class="week-head"><b>W15</b><span>第 24 單元：契約、狀態、競爭、重連、降級、AC 與人工走查。</span></div>
         <table class="map-table">
           <tr><th>時間</th><th>做什麼</th><th>入口</th></tr>
-          <tr><td>0–15</td><td><b>前測</b>（不可使用 AI）</td><td><a class="primary" href="quiz.html?set=W15pre">開始前測</a></td></tr>
-          <tr><td>15–60</td><td>講義 9＋實作</td><td><a class="secondary" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F09_%E8%BA%AB%E5%88%86%E9%A9%97%E8%AD%89%E8%88%87%E6%8E%88%E6%AC%8A%2F00_%E8%AC%9B%E7%BE%A9.md">講義</a> <a class="ghost" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F09_%E8%BA%AB%E5%88%86%E9%A9%97%E8%AD%89%E8%88%87%E6%8E%88%E6%AC%8A%2F00_%E5%AD%B8%E7%94%9F%E6%93%8D%E4%BD%9C%E6%89%8B%E5%86%8A.md">手冊</a></td></tr>
-          <tr><td>60–105</td><td>講義 10＋實作</td><td><a class="secondary" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F10_%E5%8D%B3%E6%99%82%E6%9B%B4%E6%96%B0%E8%88%87%E5%8F%AF%E8%A7%80%E6%B8%AC%E6%80%A7%2F00_%E8%AC%9B%E7%BE%A9.md">講義</a> <a class="ghost" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F10_%E5%8D%B3%E6%99%82%E6%9B%B4%E6%96%B0%E8%88%87%E5%8F%AF%E8%A7%80%E6%B8%AC%E6%80%A7%2F00_%E5%AD%B8%E7%94%9F%E6%93%8D%E4%BD%9C%E6%89%8B%E5%86%8A.md">手冊</a></td></tr>
-          <tr><td>105–120</td><td><b>後測</b>（可用 AI）</td><td><a class="primary" href="quiz.html?set=W15post">開始後測</a></td></tr>
-          <tr><td>120–180</td><td>實作、問答、作業說明</td><td><a class="secondary" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F%E5%AF%A6%E9%A9%97%E8%88%87%E9%87%8F%E6%B8%AC%2F04f_%E4%BD%9C%E6%A5%AD%E5%96%AE_H5.md">本週作業單</a></td></tr>
+          <tr><td>0–15</td><td><b>前測</b>（依本週規則）</td><td><a class="primary" href="quiz.html?set=U24pre">開始</a></td></tr>
+          <tr><td>15–60</td><td>整合與架構驗證</td><td><a class="secondary" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F17_SDD%20verify%2F00_%E8%AC%9B%E7%BE%A9.md">講義</a> <a class="ghost" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F17_SDD%20verify%2F00_%E5%AD%B8%E7%94%9F%E6%93%8D%E4%BD%9C%E6%89%8B%E5%86%8A.md">手冊</a></td></tr>
+          <tr><td>60–105</td><td>依輸入文件完成本週產出</td><td><a class="secondary" href="reader.html?file=..%2F98_%E7%A4%BA%E7%AF%84%E6%A1%88%E4%BE%8B%2F%E9%9B%B2%E7%AB%AF%E6%97%A9%E9%A4%90%E5%BA%97%2Ftasks.md">輸入</a> <a class="ghost" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F17_SDD%20verify%2F00_%E9%A9%97%E8%AD%89%E5%A0%B1%E5%91%8A%E7%AF%84%E6%9C%AC.md">產出</a></td></tr>
+          <tr><td>105–120</td><td><b>後測</b>（可使用 AI）</td><td><a class="primary" href="quiz.html?set=U24post">開始後測</a></td></tr>
+          <tr><td>120–180</td><td>整理證據、問答與下週交接</td><td><a class="secondary" href="index.html#stage-24">階段導覽</a></td></tr>
         </table>
       </article>
 
       <article class="week-card">
-        <div class="week-head"><b>W16</b><span>H6：一致性與選型；T3 全範圍後測、成果展</span></div>
+        <div class="week-head"><b>W16</b><span>第 25 單元：離開 AI 解釋需求、架構、取捨與驗證，完成反思。</span></div>
         <table class="map-table">
           <tr><th>時間</th><th>做什麼</th><th>入口</th></tr>
-          <tr><td>0–15</td><td><b>前測</b>（不可使用 AI）</td><td><a class="primary" href="quiz.html?set=W16pre">開始前測</a></td></tr>
-          <tr><td>15–60</td><td>講義 11＋實作</td><td><a class="secondary" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F11_%E4%B8%80%E8%87%B4%E6%80%A7%E5%86%AA%E7%AD%89%E8%88%87%E7%AB%B6%E6%85%8B%2F00_%E8%AC%9B%E7%BE%A9.md">講義</a> <a class="ghost" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F11_%E4%B8%80%E8%87%B4%E6%80%A7%E5%86%AA%E7%AD%89%E8%88%87%E7%AB%B6%E6%85%8B%2F00_%E5%AD%B8%E7%94%9F%E6%93%8D%E4%BD%9C%E6%89%8B%E5%86%8A.md">手冊</a></td></tr>
-          <tr><td>60–105</td><td>講義 12＋實作</td><td><a class="secondary" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F12_%E9%81%B8%E5%9E%8B%E6%96%B9%E6%B3%95%2F00_%E8%AC%9B%E7%BE%A9.md">講義</a> <a class="ghost" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F12_%E9%81%B8%E5%9E%8B%E6%96%B9%E6%B3%95%2F00_%E5%AD%B8%E7%94%9F%E6%93%8D%E4%BD%9C%E6%89%8B%E5%86%8A.md">手冊</a></td></tr>
-          <tr><td>105–120</td><td><b>後測</b>（可用 AI）</td><td><a class="primary" href="quiz.html?set=W16post">開始後測</a></td></tr>
-          <tr><td>120–180</td><td>實作、問答、作業說明</td><td><a class="secondary" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F%E5%AF%A6%E9%A9%97%E8%88%87%E9%87%8F%E6%B8%AC%2F04c_%E4%BD%9C%E6%A5%AD%E5%96%AE_R3.md">本週作業單</a></td></tr>
+          <tr><td>0–15</td><td><b>T1（無 AI）</b>（不可使用 AI）</td><td><a class="primary" href="quiz.html?set=T3">開始</a></td></tr>
+          <tr><td>15–60</td><td>T1、成果發表與反思</td><td><a class="secondary" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F18_SDD%20reflection%2F00_%E8%AC%9B%E7%BE%A9.md">講義</a> <a class="ghost" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F18_SDD%20reflection%2F00_%E5%AD%B8%E7%94%9F%E6%93%8D%E4%BD%9C%E6%89%8B%E5%86%8A.md">手冊</a></td></tr>
+          <tr><td>60–105</td><td>依輸入文件完成本週產出</td><td><a class="secondary" href="reader.html?file=..%2F98_%E7%A4%BA%E7%AF%84%E6%A1%88%E4%BE%8B%2F%E9%9B%B2%E7%AB%AF%E6%97%A9%E9%A4%90%E5%BA%97%2Fvalidation%2Freview-report.md">輸入</a> <a class="ghost" href="reader.html?file=..%2F90_%E6%8A%80%E8%A1%93%E8%88%87%E6%9E%B6%E6%A7%8B%2F18_SDD%20reflection%2F00_%E5%AD%B8%E7%94%9F%E6%93%8D%E4%BD%9C%E6%89%8B%E5%86%8A.md">產出</a></td></tr>
+          
+          <tr><td>105–180</td><td>整理證據、問答與下週交接</td><td><a class="secondary" href="index.html#stage-25">階段導覽</a></td></tr>
         </table>
       </article>
     <footer class="site-footer">

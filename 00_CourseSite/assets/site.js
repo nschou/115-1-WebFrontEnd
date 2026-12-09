@@ -152,11 +152,11 @@
       table += '</table>';
       rows.push('<div class="session-lectures">' + table + '</div>');
     }
-    if (cfg.pre) rows.push('<div class="session-row"><span class="sess-tag">前測</span><a class="doc-link sess-primary" href="' + esc(cfg.pre) + '">開始前測（不可使用 AI）</a></div>');
+    if (cfg.pre) rows.push('<div class="session-row"><span class="sess-tag">' + esc(cfg.preTag || "前測") + '</span><a class="doc-link sess-primary" href="' + esc(cfg.pre) + '">' + esc(cfg.preLabel || "開始前測（不可使用 AI）") + '</a></div>');
     (cfg.links || []).forEach(function (l) {
       rows.push('<div class="session-row"><span class="sess-tag">教材</span><a class="doc-link" href="' + esc(docHref(l.href)) + '" target="_blank" rel="noopener">' + esc(l.label) + ' ↗</a></div>');
     });
-    if (cfg.post) rows.push('<div class="session-row"><span class="sess-tag">後測</span><a class="doc-link sess-primary" href="' + esc(cfg.post) + '">開始後測（可使用 AI）</a></div>');
+    if (cfg.post) rows.push('<div class="session-row"><span class="sess-tag">' + esc(cfg.postTag || "後測") + '</span><a class="doc-link sess-primary" href="' + esc(cfg.post) + '">' + esc(cfg.postLabel || "開始後測（可使用 AI）") + '</a></div>');
     if (cfg.homework) rows.push('<div class="session-row"><span class="sess-tag">作業</span><a class="doc-link" href="' + esc(docHref(cfg.homework)) + '" target="_blank" rel="noopener">本週作業單 ↗</a></div>');
     return infoBlock("本堂課（依序完成）", '<div class="session-list">' + rows.join("") + '</div>');
   }

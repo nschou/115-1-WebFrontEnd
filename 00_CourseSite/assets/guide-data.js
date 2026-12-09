@@ -637,7 +637,7 @@ UX、Prototype 與 validation：
       outputs: "完整 research.md、決策矩陣、來源、取捨理由與未決風險。",
       handoff: "把已研究的架構選擇與限制交給 W13 形成整合 plan.md；不得回頭用技術選擇改寫已確認的業務需求。",
       traps: ["跳過 clarify 直接研究", "只列工具名稱沒有取捨", "引用沒有回到需求", "把示範限制寫成正式業務規則", "忽略降級與競爭條件"],
-      docs: ["../98_示範案例/雲端早餐店/18_spec.md", "../98_示範案例/雲端早餐店/clarify.md", "../98_示範案例/雲端早餐店/research.md", "../00_AI輔助教學計畫對應與課程執行方案.md"],
+      docs: ["../98_示範案例/雲端早餐店/18_spec.md", "../98_示範案例/雲端早餐店/clarify.md", "../98_示範案例/雲端早餐店/research.md", "../90_技術與架構/14_SDD research/00_講義.md", "../90_技術與架構/14_SDD research/00_學生操作手冊.md", "../00_AI輔助教學計畫對應與課程執行方案.md"],
       prompt: String.raw`${"{{共用規則}}"}
 
 本次階段：research.md（第 21 單元；第 20 單元已完成 clarify）
@@ -667,7 +667,7 @@ UX、Prototype 與 validation：
       outputs: "plan.md、data-model、contracts、quickstart 與風險／回退方案。",
       handoff: "把整合方案交給 W14 切出可獨立驗收的工作。",
       traps: ["plan 重新定義需求", "缺少錯誤與中斷路徑", "只畫架構不定義契約", "沒有驗證命令"],
-      docs: ["../98_示範案例/雲端早餐店/18_spec.md", "../98_示範案例/雲端早餐店/research.md", "../98_示範案例/雲端早餐店/plan.md"],
+      docs: ["../98_示範案例/雲端早餐店/18_spec.md", "../98_示範案例/雲端早餐店/research.md", "../98_示範案例/雲端早餐店/plan.md", "../90_技術與架構/15_SDD plan/00_講義.md", "../90_技術與架構/15_SDD plan/00_學生操作手冊.md"],
       prompt: String.raw`${"{{共用規則}}"}
 
 本次階段：plan.md
@@ -692,7 +692,7 @@ UX、Prototype 與 validation：
       outputs: "tasks.md、每項工作的依賴／完成條件／驗證方式，以及可檢視的實作變更。",
       handoff: "把可追溯的 tasks 與程式交給 W15 整合、測試與架構審查。",
       traps: ["tasks 只列檔案不列驗收", "跳過資料與狀態核心", "把畫面完成當成端到端完成", "AI 產出未經人工檢視"],
-      docs: ["../98_示範案例/雲端早餐店/18_spec.md", "../98_示範案例/雲端早餐店/plan.md", "../98_示範案例/雲端早餐店/tasks.md"],
+      docs: ["../98_示範案例/雲端早餐店/18_spec.md", "../98_示範案例/雲端早餐店/plan.md", "../98_示範案例/雲端早餐店/tasks.md", "../90_技術與架構/16_SDD tasks/00_講義.md", "../90_技術與架構/16_SDD tasks/00_學生操作手冊.md"],
       prompt: String.raw`${"{{共用規則}}"}
 
 本次階段：tasks.md
@@ -716,7 +716,7 @@ UX、Prototype 與 validation：
       outputs: "測試報告、程式檢視紀錄、無障礙／人工走查證據、Prompt／Token／修正紀錄。",
       handoff: "把可追溯的成品與證據交給 W16 做 T1、發表與反思。",
       traps: ["只跑 happy path", "把自動通過當成體驗通過", "忽略 N/A 與未決限制", "修正後沒有回指需求"],
-      docs: ["../98_示範案例/雲端早餐店/18_spec.md", "../98_示範案例/雲端早餐店/plan.md", "../98_示範案例/雲端早餐店/tasks.md", "../98_示範案例/雲端早餐店/validation/review-report.md"],
+      docs: ["../98_示範案例/雲端早餐店/18_spec.md", "../98_示範案例/雲端早餐店/plan.md", "../98_示範案例/雲端早餐店/tasks.md", "../98_示範案例/雲端早餐店/validation/review-report.md", "../90_技術與架構/17_SDD verify/00_講義.md", "../90_技術與架構/17_SDD verify/00_學生操作手冊.md", "../90_技術與架構/17_SDD verify/00_驗證報告範本.md"],
       prompt: String.raw`${"{{共用規則}}"}
 
 本次階段：整合、測試與架構審查
@@ -740,7 +740,7 @@ UX、Prototype 與 validation：
       outputs: "T1 作答、成果展示、個人反思與資料封存。",
       handoff: "把學習結果、限制與可重現證據封存，作為下一輪課程改善依據。",
       traps: ["把作品展示當成學習證據", "只描述 AI 做了什麼", "沒有比較 T0／T1", "沒有說明如何驗證"],
-      docs: ["../00_AI輔助教學計畫對應與課程執行方案.md", "../00_課程中間回顧與思考框架.md", "../98_示範案例/雲端早餐店/18_spec.md"],
+      docs: ["../00_AI輔助教學計畫對應與課程執行方案.md", "../00_課程中間回顧與思考框架.md", "../90_技術與架構/18_SDD reflection/00_講義.md", "../90_技術與架構/18_SDD reflection/00_學生操作手冊.md", "../98_示範案例/雲端早餐店/18_spec.md"],
       prompt: String.raw`${"{{共用規則}}"}
 
 本次階段：T1、成果發表與反思
@@ -781,59 +781,52 @@ window.GUIDE_SESSION = {
     post: "quiz.html?set=U20post"
   },
   "21": {
-    pre: "quiz.html?set=W12pre", post: "quiz.html?set=W12post",
+    pre: "quiz.html?set=U21pre", post: "quiz.html?set=U21post",
     links: [
-      { label: "講義 3", href: "../90_技術與架構/03_樣式策略/00_講義.md" },
-      { label: "手冊 3", href: "../90_技術與架構/03_樣式策略/00_學生操作手冊.md" },
-      { label: "講義 4", href: "../90_技術與架構/04_React與狀態/00_講義.md" },
-      { label: "手冊 4", href: "../90_技術與架構/04_React與狀態/00_學生操作手冊.md" },
-      { label: "每週流程", href: "weeks.html" }
-    ],
-    homework: "../90_技術與架構/實驗與量測/04a_作業單_R1.md"
+      { label: "第 21 單元講義：research.md", href: "../90_技術與架構/14_SDD research/00_講義.md" },
+      { label: "第 21 單元操作手冊", href: "../90_技術與架構/14_SDD research/00_學生操作手冊.md" },
+      { label: "第 20 單元交接：clarify.md", href: "../98_示範案例/雲端早餐店/clarify.md" },
+      { label: "研究產出：research.md", href: "../98_示範案例/雲端早餐店/research.md" }
+    ]
   },
   "22": {
-    pre: "quiz.html?set=W13pre", post: "quiz.html?set=W13post",
+    pre: "quiz.html?set=U22pre", post: "quiz.html?set=U22post",
     links: [
-      { label: "講義 5", href: "../90_技術與架構/05_TypeScript與Zod/00_講義.md" },
-      { label: "手冊 5", href: "../90_技術與架構/05_TypeScript與Zod/00_學生操作手冊.md" },
-      { label: "講義 6", href: "../90_技術與架構/06_資料模型與ORM/00_講義.md" },
-      { label: "手冊 6", href: "../90_技術與架構/06_資料模型與ORM/00_學生操作手冊.md" },
-      { label: "每週流程", href: "weeks.html" }
-    ],
-    homework: "../90_技術與架構/實驗與量測/04a_作業單_R1.md"
+      { label: "第 22 單元講義：plan.md", href: "../90_技術與架構/15_SDD plan/00_講義.md" },
+      { label: "第 22 單元操作手冊", href: "../90_技術與架構/15_SDD plan/00_學生操作手冊.md" },
+      { label: "第 21 單元輸入：research.md", href: "../98_示範案例/雲端早餐店/research.md" },
+      { label: "方案產出：plan.md", href: "../98_示範案例/雲端早餐店/plan.md" }
+    ]
   },
   "23": {
-    pre: "quiz.html?set=W14pre", post: "quiz.html?set=W14post",
+    pre: "quiz.html?set=U23pre", post: "quiz.html?set=U23post",
     links: [
-      { label: "講義 7", href: "../90_技術與架構/07_資料庫與serverless/00_講義.md" },
-      { label: "手冊 7", href: "../90_技術與架構/07_資料庫與serverless/00_學生操作手冊.md" },
-      { label: "講義 8", href: "../90_技術與架構/08_REST契約與錯誤處理/00_講義.md" },
-      { label: "手冊 8", href: "../90_技術與架構/08_REST契約與錯誤處理/00_學生操作手冊.md" },
-      { label: "每週流程", href: "weeks.html" }
-    ],
-    homework: "../90_技術與架構/實驗與量測/04b_作業單_R2.md"
+      { label: "第 23 單元講義：tasks.md", href: "../90_技術與架構/16_SDD tasks/00_講義.md" },
+      { label: "第 23 單元操作手冊", href: "../90_技術與架構/16_SDD tasks/00_學生操作手冊.md" },
+      { label: "第 22 單元輸入：plan.md", href: "../98_示範案例/雲端早餐店/plan.md" },
+      { label: "工作切片產出：tasks.md", href: "../98_示範案例/雲端早餐店/tasks.md" }
+    ]
   },
   "24": {
-    pre: "quiz.html?set=W15pre", post: "quiz.html?set=W15post",
+    pre: "quiz.html?set=U24pre", post: "quiz.html?set=U24post",
     links: [
-      { label: "講義 9", href: "../90_技術與架構/09_身分驗證與授權/00_講義.md" },
-      { label: "手冊 9", href: "../90_技術與架構/09_身分驗證與授權/00_學生操作手冊.md" },
-      { label: "講義 10", href: "../90_技術與架構/10_即時更新與可觀測性/00_講義.md" },
-      { label: "手冊 10", href: "../90_技術與架構/10_即時更新與可觀測性/00_學生操作手冊.md" },
-      { label: "每週流程", href: "weeks.html" }
-    ],
-    homework: "../90_技術與架構/實驗與量測/04b_作業單_R2.md"
+      { label: "第 24 單元講義：整合與架構驗證", href: "../90_技術與架構/17_SDD verify/00_講義.md" },
+      { label: "第 24 單元操作手冊", href: "../90_技術與架構/17_SDD verify/00_學生操作手冊.md" },
+      { label: "第 24 單元驗證報告範本", href: "../90_技術與架構/17_SDD verify/00_驗證報告範本.md" },
+      { label: "既有驗證證據：review-report.md", href: "../98_示範案例/雲端早餐店/validation/review-report.md" },
+      { label: "第 23 單元輸入：tasks.md", href: "../98_示範案例/雲端早餐店/tasks.md" }
+    ]
   },
   "25": {
-    pre: "quiz.html?set=W16pre", post: "quiz.html?set=W16post",
+    pre: "quiz.html?set=T3", preTag: "T1", preLabel: "開始 T1（無 AI）",
     links: [
-      { label: "講義 11", href: "../90_技術與架構/11_一致性冪等與競態/00_講義.md" },
-      { label: "手冊 11", href: "../90_技術與架構/11_一致性冪等與競態/00_學生操作手冊.md" },
-      { label: "講義 12", href: "../90_技術與架構/12_選型方法/00_講義.md" },
-      { label: "手冊 12", href: "../90_技術與架構/12_選型方法/00_學生操作手冊.md" },
-      { label: "全範圍後測（無 AI）", href: "quiz.html?set=T3" },
+      { label: "第 25 單元講義：T1、成果發表與反思", href: "../90_技術與架構/18_SDD reflection/00_講義.md" },
+      { label: "第 25 單元操作手冊", href: "../90_技術與架構/18_SDD reflection/00_學生操作手冊.md" },
+      { label: "第 24 單元驗證報告範本", href: "../90_技術與架構/17_SDD verify/00_驗證報告範本.md" },
+      { label: "完整 SDD 研究產出：research.md", href: "../98_示範案例/雲端早餐店/research.md" },
+      { label: "完整 SDD 計畫：plan.md", href: "../98_示範案例/雲端早餐店/plan.md" },
+      { label: "完整 SDD 工作切片：tasks.md", href: "../98_示範案例/雲端早餐店/tasks.md" },
       { label: "每週流程", href: "weeks.html" }
-    ],
-    homework: "../90_技術與架構/實驗與量測/04c_作業單_R3.md"
+    ]
   }
 };

@@ -35,6 +35,17 @@ export const MATERIALS = [
   ,{ audience: "ref", type: "導覽", group: "導覽", title: "示範案例走讀（01 → 18）", desc: "照順序看一次案例：每份回答什麼、下一份接什麼", href: "case.html", kind: "page" }
   ,{ audience: "teach", type: "講義", group: "SDD clarify", title: "第 20 單元講義：SDD clarify", desc: "Spec Kit 安裝、init、constitution、clarify.md 與 modify spec.md", href: "../90_技術與架構/13_SDD clarify/00_講義.md", kind: "doc" }
   ,{ audience: "learn", type: "操作手冊", group: "SDD clarify", title: "第 20 單元手冊：clarify.md & modify spec.md", desc: "逐步完成安裝、憲章、clarify、spec 同步與第 21 單元交接", href: "../90_技術與架構/13_SDD clarify/00_學生操作手冊.md", kind: "doc" }
+  ,{ audience: "teach", type: "講義", group: "SDD research", title: "第 21 單元講義：research.md 與架構取捨", desc: "從 clarify 未決事項建立研究問題，比較候選方案、證據、取捨與決策門", href: "../90_技術與架構/14_SDD research/00_講義.md", kind: "doc" }
+  ,{ audience: "learn", type: "操作手冊", group: "SDD research", title: "第 21 單元手冊：完成 research.md", desc: "建立 RQ、方案比較、來源紀錄、研究結論與交接摘要", href: "../90_技術與架構/14_SDD research/00_學生操作手冊.md", kind: "doc" }
+  ,{ audience: "teach", type: "講義", group: "SDD plan", title: "第 22 單元講義：plan.md 與共同架構", desc: "把 spec 與 research 整合成責任邊界、資料模型、契約、狀態與垂直切片", href: "../90_技術與架構/15_SDD plan/00_講義.md", kind: "doc" }
+  ,{ audience: "learn", type: "操作手冊", group: "SDD plan", title: "第 22 單元手冊：完成 plan.md", desc: "建立元件邊界、資料模型、命令契約、失敗路徑與第一個垂直切片", href: "../90_技術與架構/15_SDD plan/00_學生操作手冊.md", kind: "doc" }
+  ,{ audience: "teach", type: "講義", group: "SDD tasks", title: "第 23 單元講義：tasks.md 與 AI 協作實作", desc: "依 plan 依賴切出可驗收工作，控制 AI 修改範圍並留下證據", href: "../90_技術與架構/16_SDD tasks/00_講義.md", kind: "doc" }
+  ,{ audience: "learn", type: "操作手冊", group: "SDD tasks", title: "第 23 單元手冊：完成 tasks.md", desc: "建立 task 卡、依賴圖、窄範圍 AI prompt、驗證與回退紀錄", href: "../90_技術與架構/16_SDD tasks/00_學生操作手冊.md", kind: "doc" }
+  ,{ audience: "teach", type: "講義", group: "SDD verify", title: "第 24 單元講義：整合與架構驗證", desc: "用追溯矩陣檢查契約、狀態、競爭、重連、降級、AC 與人工走查", href: "../90_技術與架構/17_SDD verify/00_講義.md", kind: "doc" }
+  ,{ audience: "learn", type: "操作手冊", group: "SDD verify", title: "第 24 單元手冊：整合、測試與架構驗證", desc: "建立驗證矩陣，區分 PASS、FAIL、N/A、未驗證並留下修正證據", href: "../90_技術與架構/17_SDD verify/00_學生操作手冊.md", kind: "doc" }
+  ,{ audience: "learn", type: "範本", group: "SDD verify", title: "第 24 單元驗證報告範本", desc: "記錄 AC、task、測試、人工走查、失敗修正與未決限制", href: "../90_技術與架構/17_SDD verify/00_驗證報告範本.md", kind: "doc" }
+  ,{ audience: "teach", type: "講義", group: "SDD reflection", title: "第 25 單元講義：T1、成果發表與反思", desc: "離開 AI 解釋需求、架構、狀態、取捨與驗證，完成成果展示與反思", href: "../90_技術與架構/18_SDD reflection/00_講義.md", kind: "doc" }
+  ,{ audience: "learn", type: "操作手冊", group: "SDD reflection", title: "第 25 單元手冊：T1、成果發表與反思", desc: "完成 T1 無 AI 作答、成果展示、驗證索引與個人反思", href: "../90_技術與架構/18_SDD reflection/00_學生操作手冊.md", kind: "doc" }
   ,{ audience: "teach", type: "講義", group: "技術與架構", title: "技術與架構：課程地圖（W11–W16）", desc: "八項主題檢視、P0/P1、十二講、台灣用語對照", href: "../90_技術與架構/00_課程地圖.md", kind: "doc" }
   ,{ audience: "teach", type: "講義", group: "技術與架構", title: "第 1 講講義：全端地圖與請求生命週期", desc: "四層、八步、狀態碼、HTTPS/CORS、快取、拆解 1 秒", href: "../90_技術與架構/01_全端地圖與請求生命週期/00_講義.md", kind: "doc" }
   ,{ audience: "learn", type: "操作手冊", group: "技術與架構", title: "第 1 講手冊：全端地圖與請求生命週期", desc: "六個步驟，每步有「這樣算完成」", href: "../90_技術與架構/01_全端地圖與請求生命週期/00_學生操作手冊.md", kind: "doc" }

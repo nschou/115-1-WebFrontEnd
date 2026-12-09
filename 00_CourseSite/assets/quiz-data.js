@@ -49,6 +49,86 @@ window.QUIZ_DATA = {
         { id:"U20post-4", type:"short", text:"（不可使用 AI）說明 `clarify.md`、`spec.md` 與 `research.md` 在第 20 與第 21 單元的先後關係。", noAI:true },
         { id:"U20post-5", type:"single", text:"若 Spec Kit 找不到要檢查的文件，首先應檢查哪一項？", options:["active feature directory 是否包含 `spec.md`","是否已經選好 WebSocket","是否已經完成 tasks.md","是否已經部署到 GitHub Pages"] }
       ] },
+    { id: "U21pre", kind: "pre", aiAllowed: false, minutes: 15,
+      title: "第 21 單元前測：research.md 與架構取捨",
+      note: "本份不可使用 AI。先依目前理解作答；不會的題目寫下需要查證的證據。",
+      questions: [
+        { id:"U21pre-1", type:"single", text:"第 21 單元的 research.md 主要要回答什麼？", options:["如何可靠實現已確認的需求並比較取捨","直接把畫面切成檔案","替學生完成所有程式","重新決定市場與角色"] },
+        { id:"U21pre-2", type:"short", text:"一個好的 research question（研究問題）至少要回指哪些上游資料？" },
+        { id:"U21pre-3", type:"single", text:"比較兩個架構方案時，除了優點，還必須寫什麼？", options:["代價、風險、適用條件與證據","作者喜歡的顏色","檔案數量","AI 使用次數"] },
+        { id:"U21pre-4", type:"short", text:"（不可使用 AI）為什麼第 20 單元完成 clarify 後，不能直接把技術偏好寫成研究結論？", noAI:true },
+        { id:"U21pre-5", type:"short", text:"research.md 完成後，下一個階段要把哪些內容整合進 plan.md？" }
+      ] },
+    { id: "U21post", kind: "post", aiAllowed: true, minutes: 15,
+      title: "第 21 單元後測：研究問題、證據與取捨",
+      note: "本份可使用 AI；第 4 題不可使用 AI。答案必須回指研究條件與來源。",
+      questions: [
+        { id:"U21post-1", type:"short", text:"請把「四端要在 1 秒內看到一致狀態」改寫成一個可研究的 RQ，並列出兩個候選方案。" },
+        { id:"U21post-2", type:"single", text:"下列哪一項最能支持「採用某方案」的結論？", options:["需求條件、來源證據、替代方案、代價與驗證影響","團隊都聽過這個工具","套件下載量最高","AI 說這是最佳方案"] },
+        { id:"U21post-3", type:"short", text:"研究結論要如何影響下一單元的資料模型、契約或測試？請舉一例。" },
+        { id:"U21post-4", type:"short", text:"（不可使用 AI）說明 research.md 與 plan.md 的責任差異。", noAI:true },
+        { id:"U21post-5", type:"short", text:"若正式多實例事件廣播尚未有足夠證據，research.md 應如何記錄，而不是假裝已完成？" }
+      ] },
+    { id: "U22pre", kind: "pre", aiAllowed: false, minutes: 15,
+      title: "第 22 單元前測：plan.md 與共同架構",
+      note: "本份不可使用 AI。第 4 題是上週 research 與本週 plan 的銜接題。",
+      questions: [
+        { id:"U22pre-1", type:"single", text:"plan.md 的主要責任是什麼？", options:["把 spec 與 research 整合成可實作、可驗證的共同架構","列出所有尚未研究的工具","只描述頁面外觀","取代原本的需求規格"] },
+        { id:"U22pre-2", type:"short", text:"為什麼 plan.md 必須同時寫出元件負責什麼與不負責什麼？" },
+        { id:"U22pre-3", type:"single", text:"一份完整的 API（應用程式介面）契約至少應包含什麼？", options:["輸入、輸出、錯誤、權限與重試語意","只有 URL","只有資料表名稱","只有畫面截圖"] },
+        { id:"U22pre-4", type:"short", text:"（不可使用 AI）什麼是第一個垂直切片？為什麼不能只做一個畫面？", noAI:true },
+        { id:"U22pre-5", type:"short", text:"research.md 的哪一類內容會直接成為 plan.md 的輸入？" }
+      ] },
+    { id: "U22post", kind: "post", aiAllowed: true, minutes: 15,
+      title: "第 22 單元後測：邊界、契約與垂直切片",
+      note: "本份可使用 AI；第 4 題不可使用 AI。請以雲端早餐店的狀態與 AC 作答。",
+      questions: [
+        { id:"U22post-1", type:"short", text:"請描述「S5（製作完成，待店員確認）入櫃成為 S6（可取餐）」從 UI（使用者介面）命令、服務檢查、交易、事件到畫面更新的責任分工。" },
+        { id:"U22post-2", type:"single", text:"哪一項不應由 UI（使用者介面）自行決定？", options:["訂單狀態是否合法轉換","顯示 loading","顯示欄位錯誤","提供重試按鈕"] },
+        { id:"U22post-3", type:"short", text:"為什麼 plan.md 要同時定義唯一性、交易、版本或冪等規則？" },
+        { id:"U22post-4", type:"short", text:"（不可使用 AI）說明 plan.md 與 tasks.md 的差別。", noAI:true },
+        { id:"U22post-5", type:"short", text:"請寫出一個可觀察的第一垂直切片完成條件，不要只寫檔名或元件名稱。" }
+      ] },
+    { id: "U23pre", kind: "pre", aiAllowed: false, minutes: 15,
+      title: "第 23 單元前測：tasks.md 與受控 AI 實作",
+      note: "本份不可使用 AI。第 4 題要說明你會留下什麼證據。",
+      questions: [
+        { id:"U23pre-1", type:"single", text:"一張可驗收的 task 卡最重要的內容是什麼？", options:["來源、依賴、可觀察完成條件與驗證方式","檔案名稱越多越好","AI 產出的程式碼行數","畫面顏色"] },
+        { id:"U23pre-2", type:"short", text:"為什麼應先完成契約、資料與狀態核心，再做完整畫面？" },
+        { id:"U23pre-3", type:"single", text:"讓 AI 修改程式前，最安全的第一步是什麼？", options:["先提供 task 邊界並要求列出檔案、假設與驗證方式","直接要求一次完成整個系統","只貼錯誤訊息不給來源","接受所有自動修改"] },
+        { id:"U23pre-4", type:"short", text:"（不可使用 AI）如果一張 task 沒有測試或人工走查證據，可以直接標示完成嗎？為什麼？", noAI:true },
+        { id:"U23pre-5", type:"short", text:"tasks.md 如何表達工作之間的依賴？" }
+      ] },
+    { id: "U23post", kind: "post", aiAllowed: true, minutes: 15,
+      title: "第 23 單元後測：可追溯工作與 AI 協作",
+      note: "本份可使用 AI；第 4 題不可使用 AI。請區分程式產出與驗證證據。",
+      questions: [
+        { id:"U23post-1", type:"short", text:"請把「完成付款」拆成一張可驗收 task，至少寫來源、依賴、完成條件與驗證方式。" },
+        { id:"U23post-2", type:"single", text:"哪一項是可觀察的完成條件？", options:["同一冪等鍵重送只產生一個付款結果","建立 PaymentService 檔案","AI 說程式合理","按鈕看起來完成"] },
+        { id:"U23post-3", type:"short", text:"請列出 AI 協作的一個人工檢查點，以及不通過時要留下什麼紀錄。" },
+        { id:"U23post-4", type:"short", text:"（不可使用 AI）沒有實際輸出時，task 應標示什麼狀態，而不是 PASS？", noAI:true },
+        { id:"U23post-5", type:"short", text:"為什麼 tasks.md 的順序要依依賴，而不是依畫面清單排列？" }
+      ] },
+    { id: "U24pre", kind: "pre", aiAllowed: false, minutes: 15,
+      title: "第 24 單元前測：整合與架構驗證",
+      note: "本份不可使用 AI。請依證據判斷，不用「應該可以」作答。",
+      questions: [
+        { id:"U24pre-1", type:"single", text:"什麼情況才可以把一項驗證標示 PASS？", options:["有實際輸出或人工觀察，且符合明確完成條件","程式碼看起來合理","測試還沒跑但沒有錯誤","AI 說已完成"] },
+        { id:"U24pre-2", type:"short", text:"FAIL、N/A 與未驗證三者有什麼差別？" },
+        { id:"U24pre-3", type:"short", text:"驗證矩陣要把哪些項目連在一起？" },
+        { id:"U24pre-4", type:"short", text:"（不可使用 AI）為什麼只跑成功流程，不能證明付款重送、非法狀態與斷線都安全？", noAI:true },
+        { id:"U24pre-5", type:"single", text:"發現程式與 spec 矛盾時，首先應該做什麼？", options:["回指來源並判斷應修程式、plan 或 spec","直接把 spec 刪掉","把測試改成通過","先宣稱 N/A"] }
+      ] },
+    { id: "U24post", kind: "post", aiAllowed: true, minutes: 15,
+      title: "第 24 單元後測：證據、失敗與交接",
+      note: "本份可使用 AI；第 4 題不可使用 AI。沒有證據的項目必須保留未驗證。",
+      questions: [
+        { id:"U24post-1", type:"short", text:"請為 AC-12 建立一列驗證矩陣，包含來源、task、測試／人工證據與結果。" },
+        { id:"U24post-2", type:"single", text:"若測試證明廚師可以直接把 S5（製作完成，待店員確認）改成 S6（可取餐），最正確的處理是什麼？", options:["記錄 FAIL、指出狀態邊界並修正後重跑","把 AC-12 改掉","標示 N/A","只把按鈕藏起來"] },
+        { id:"U24post-3", type:"short", text:"人工走查能發現哪些自動測試可能漏掉的問題？請舉兩項。" },
+        { id:"U24post-4", type:"short", text:"（不可使用 AI）請用一句話區分 PASS、FAIL、N/A 與未驗證。", noAI:true },
+        { id:"U24post-5", type:"short", text:"第 24 單元要交給第 25 單元的，不只是什麼結果，還包括哪些限制與證據？" }
+      ] },
     { id: "W12pre", kind: "pre", aiAllowed: false, minutes: 15,
       title: "W12 前測：樣式策略與前端狀態",
       note: "本份不可使用 AI。第 4 題是上週（W11）的保留題。",
